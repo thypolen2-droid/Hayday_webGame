@@ -45,8 +45,8 @@ A modern, high-performance 3D farming simulator built for the web. Experience th
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/hayday-web.git
-   cd hayday-web
+   git clone https://github.com/thypolen2-droid/Hayday_webGame.git
+   cd Hayday_webGame
    ```
 
 2. **Install dependencies**
